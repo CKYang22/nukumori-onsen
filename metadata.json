@@ -1,0 +1,6 @@
+{
+  "name": "山寺秘汤 · Mountain Temple Onsen",
+  "description": "3D 沉浸式多人泡汤漫步网页应用，体验竹林石阶、桧木内汤、露天岩浴、四季更替与昼夜流转的静谧山寺温泉。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
